@@ -13,6 +13,6 @@
   status = 200
 
 [[headers]]
-  for = "/app.jsx"
+  for = "/app.js"
   [headers.values]
     Content-Type = "text/babel; charset=utf-8"
